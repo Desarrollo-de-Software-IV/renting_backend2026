@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Mantenimiento de películas</title>
+    </head>
+    <body>
+        <div class="container">
+            <h1>Mantenimiento de películas</h1>
+            <form action = "#" th:action="@{/findMovies}" method="Post">
+                Titulo de la película: <input type="text" name="titulo"><br>
+                Nombre género: <input type="text" name="genero">
+                <input type="submit" value="Buscar">
+            </form>
+
+
+        </div>
+    </body>
+</html>
